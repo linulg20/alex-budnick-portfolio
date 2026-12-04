@@ -157,7 +157,7 @@ nav a:hover,
 .about-image {
   background:
     linear-gradient(0deg, rgba(0, 0, 0, .1), rgba(0, 0, 0, .1)),
-    url("alex-portrait.jpg") center / cover no-repeat;
+    url("alex-potrait.jpeg") center / cover no-repeat;
 }
 
 /* Hide the placeholder label once Alex's photo is added */
