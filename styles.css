@@ -125,3 +125,42 @@ nav a:hover,
       radial-gradient(ellipse at 8% 78%, rgba(18, 132, 148, .14), transparent 42%);
   }
 }
+
+
+/* Top hero image */
+.hero-image {
+  background:
+    linear-gradient(90deg, rgba(9, 12, 11, .65), transparent 76%),
+    url("images/hero-1.jpg") center / cover no-repeat;
+}
+
+/* Project card images */
+.project-one::before {
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, .25), transparent 35%, rgba(0, 0, 0, .7)),
+    url("images/place-between.jpg") center / cover no-repeat;
+}
+
+.project-two::before {
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, .25), transparent 35%, rgba(0, 0, 0, .7)),
+    url("images/after-the-rain.jpg") center / cover no-repeat;
+}
+
+.project-three::before {
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, .25), transparent 35%, rgba(0, 0, 0, .7)),
+    url("images/quiet-hours.jpg") center / cover no-repeat;
+}
+
+/* About portrait */
+.about-image {
+  background:
+    linear-gradient(0deg, rgba(0, 0, 0, .1), rgba(0, 0, 0, .1)),
+    url("alex-portrait.jpg") center / cover no-repeat;
+}
+
+/* Hide the placeholder label once Alex's photo is added */
+.about-image::after {
+  content: none;
+}
